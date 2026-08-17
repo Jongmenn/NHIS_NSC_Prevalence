@@ -1,0 +1,21 @@
+             P2010 -- per-person prevalence flags (H1 inpatient, H2 outpatient, H3 either) from PYEAR macro
+
+
+person_id    sgg  h1  h2  h3
+---------  -----  --  --  --
+P00001     11010   1   .   0
+P00002     11010   .   1   0
+P00003     11010   1   .   0
+P00004     26010   .   .   0
+P00005     26010   .   .   0
+P00007     11010   1   .   0
+P00008     26010   .   .   0
+
+                             P_SGG2010 -- district-level prevalence counts from PYEAR macro
+
+
+  sgg  SIDO  H1  H2  H3
+-----  ----  --  --  --
+11010  11     3   1   0
+26010  26     .   .   0
+
