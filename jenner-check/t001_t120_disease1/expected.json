@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T14:45:00Z",
+  "_captured_run_id": "r_a4c4c772483b4ca49afd3d34a2c8a678",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote T120_2010 (12 rows, 10 columns).",
+    "NOTE: Wrote A.T120_2010 (11 rows, 25 columns).",
+    "NOTE: Wrote A.T120_U_2010 (10 rows, 24 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

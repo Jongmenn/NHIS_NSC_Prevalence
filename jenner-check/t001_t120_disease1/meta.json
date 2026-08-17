@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_t120_disease1",
+  "source_file": "표본DB유병률산출코드.sas",
+  "source_blob_sha": "c49fbe34b39510db0649702ade6face96c7dbc33",
+  "source_commit": "7af3fd8452f19bf1eae9163675a2843944f31aa7",
+  "notes": "Exercises the %T120_DISEASE1 macro (source lines 5-135) unmodified in logic: cleans annual eligibility (JK) and claims (T120) extracts, derives demographic flags, filters to the J45-J46 ICD range, and dedupes same-day claims by DKEY/CNT_DD/ICD_SCORE. Upstream LIBNAMEs point at private local NHIS drives, so this bundle substitutes small fabricated DATALINES (8 mock beneficiaries, 12 mock claims) shaped to the columns the macro reads. Two mechanical fixes were required to run: source line 126 has a typo 'DESENDING' for 'DESCENDING' in the PROC SORT BY clause (verified against live SAS-doc semantics and Jenner itself: it is not a valid BY-option or dataset variable, so Jenner correctly errors 'Variable DESENDING not found' -- this is the script's own bug, not a Jenner one, so no regression test was filed); corrected to DESCENDING here. No other logic changed."
+}

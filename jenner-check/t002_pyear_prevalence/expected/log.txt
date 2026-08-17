@@ -1,0 +1,160 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library A uses 1 concatenated paths.
+NOTE: DATA JK_2010
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote JK_2010 (8 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA T120_2010
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote T120_2010 (12 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A.JK2010
+
+
+NOTE: Read 8 rows from JK_2010.
+NOTE: Wrote A.JK2010 (8 rows, 46 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A.T120_2010
+
+
+NOTE: Read 12 rows from T120_2010.
+NOTE: Wrote A.T120_2010 (11 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=A.T120_2010
+
+NOTE: Read 11 rows from A.T120_2010.
+NOTE: Wrote A.T120_2010 (11 rows, 25 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA A.T120_U_2010
+
+
+NOTE: Read 11 rows from A.T120_2010.
+NOTE: Wrote A.T120_U_2010 (10 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=A.T120_U_2010
+
+NOTE: Read 10 rows from A.T120_U_2010.
+NOTE: Wrote A.T120_U_2010 (10 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=A.T120_U_2010
+
+NOTE: 3 duplicate observations were deleted.
+NOTE: Read 10 rows from A.T120_U_2010.
+NOTE: Wrote A.ID2010 (7 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA A.ID2010
+
+
+NOTE: Read 7 rows from A.ID2010.
+NOTE: Wrote A.ID2010 (7 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A.D1
+
+
+NOTE: Read 10 rows from A.T120_U_2010.
+NOTE: Wrote A.D1 (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=A.D1
+
+NOTE: Read 3 rows from A.D1.
+NOTE: Wrote A.D1 (3 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+WARNING: Variable person_id already exists on file A.D1_2010.
+NOTE: Table A.D1_2010 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA A.D1_2010
+
+
+NOTE: Read 7 rows from A.D1_2010.
+NOTE: Wrote A.D1_2010 (7 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A.D2
+
+
+NOTE: Read 10 rows from A.T120_U_2010.
+NOTE: Wrote A.D2 (7 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table A.D2_2010 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA A.D2_2010
+
+
+NOTE: Read 4 rows from A.D2_2010.
+NOTE: Wrote A.D2_2010 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable person_id already exists on file A.P2010.
+NOTE: Table A.P2010 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA A.P2010
+
+
+NOTE: Read 7 rows from A.P2010.
+NOTE: Wrote A.P2010 (7 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable person_id already exists on file A.P2010.
+NOTE: Table A.P2010 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA A.P2010
+
+
+NOTE: Read 7 rows from A.P2010.
+NOTE: Wrote A.P2010 (7 rows, 49 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table A.P_SGG2010 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA A.P_SGG2010
+
+
+NOTE: Read 2 rows from A.P_SGG2010.
+NOTE: Wrote A.P_SGG2010 (2 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to P2010 -- per-person prevalence flags (H1 inpatient, H2 outpatient, H3 either) from PYEAR macro.
+NOTE: PROC PRINT data=A.P2010
+
+NOTE: PROC PRINT completed: 7 observations printed, 5 variables
+NOTE: Option TITLE changed to P_SGG2010 -- district-level prevalence counts from PYEAR macro.
+NOTE: PROC PRINT data=A.P_SGG2010
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables

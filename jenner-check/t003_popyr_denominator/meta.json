@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_popyr_denominator",
+  "source_file": "표본DB유병률산출코드.sas",
+  "source_blob_sha": "c49fbe34b39510db0649702ade6face96c7dbc33",
+  "source_commit": "7af3fd8452f19bf1eae9163675a2843944f31aa7",
+  "notes": "Exercises the %POPYR macro (source lines 386-399) unmodified: a PROC SQL GROUP BY SGG rollup of the eligibility table into the sample population denominator (total, male, female, and 38 age x sex indicator sums) that the rest of the pipeline divides prevalence counts by to get a rate. Reuses the same JK-side derivation from %T120_DISEASE1 (lines 6-59, reproduced inline here since %POPYR only needs the eligibility half, not the claims half already covered by t001/t002) against the same 8-beneficiary, 2-district mock DATALINES as t002. Clean run, no fixes needed beyond the fabricated input data -- this macro has no external LIBNAME dependency beyond A.JK&YR., which t001/t002's DESENDING-typo fix does not touch."
+}
